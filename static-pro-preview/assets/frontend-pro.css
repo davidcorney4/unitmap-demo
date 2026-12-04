@@ -1,0 +1,95 @@
+/* UnitMap Pro front end: filter bar + level tabs. Logical properties only (RTL-ready). */
+.unitmap-filters {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 10px 14px;
+	margin-block: 0 12px;
+	padding: 10px 12px;
+	border: 1px solid #e2e4e7;
+	border-radius: 10px;
+	background: #f8f9fa;
+	font-size: 14px;
+}
+.unitmap-filter { display: flex; flex-direction: column; gap: 4px; min-inline-size: 0; }
+.unitmap-filter > label,
+.unitmap-filter-label { font-size: 12px; font-weight: 600; color: #3c434a; }
+.unitmap-filters select,
+.unitmap-filters input[type="number"] {
+	box-sizing: border-box;
+	min-block-size: 36px;
+	padding-block: 4px;
+	padding-inline: 8px;
+	border: 1px solid #8c8f94;
+	border-radius: 6px;
+	background: #fff;
+	font: inherit;
+	color: #1d2327;
+}
+.unitmap-range { display: flex; align-items: center; gap: 6px; }
+.unitmap-range input[type="number"] { inline-size: 7.5em; }
+.unitmap-filter-reset {
+	min-block-size: 36px;
+	padding-block: 4px;
+	padding-inline: 14px;
+	border: 1px solid #8c8f94;
+	border-radius: 6px;
+	background: #fff;
+	font: inherit;
+	cursor: pointer;
+}
+.unitmap-filter-reset:hover,
+.unitmap-filter-reset:focus-visible { background: #f0f0f1; }
+.unitmap-count { flex-basis: 100%; margin: 0; font-size: 13px; color: #50575e; }
+
+.unitmap-levels {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-block: 0 10px;
+}
+.unitmap-level-tab {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-block-size: 36px;
+	padding-block: 4px;
+	padding-inline: 14px;
+	border: 1px solid #c3c4c7;
+	border-radius: 999px;
+	background: #fff;
+	color: #1d2327;
+	font: inherit;
+	font-size: 14px;
+	cursor: pointer;
+}
+.unitmap-level-tab:hover { border-color: #1d2327; }
+.unitmap-level-tab[aria-selected="true"] { border-color: #1d2327; background: #1d2327; color: #fff; }
+.unitmap-level-tab:focus-visible { outline: 2px solid #2271b1; outline-offset: 2px; }
+.unitmap-level-count {
+	min-inline-size: 1.6em;
+	padding-inline: 6px;
+	border-radius: 999px;
+	background: rgba(0, 0, 0, 0.08);
+	font-size: 12px;
+	text-align: center;
+}
+.unitmap-level-tab[aria-selected="true"] .unitmap-level-count { background: rgba(255, 255, 255, 0.2); }
+
+/* Non-matching units: dimmed and out of the interaction / tab order. */
+.unitmap-unit.is-dimmed,
+.unitmap-unit.is-dimmed:hover {
+	fill-opacity: 0.08;
+	stroke-opacity: 0.25;
+	pointer-events: none;
+	cursor: default;
+}
+
+@media (max-width: 600px) {
+	.unitmap-filters { gap: 8px; }
+	.unitmap-filter { flex: 1 1 40%; }
+	.unitmap-filter-price { flex-basis: 100%; }
+	.unitmap-range input[type="number"] { flex: 1; inline-size: auto; min-inline-size: 0; }
+	.unitmap-filters select,
+	.unitmap-filters input[type="number"] { font-size: 16px; }
+}

@@ -1,0 +1,15 @@
+/* Static preview page chrome (logical properties: works in LTR and RTL). */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, "Heebo", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color: #1f2937; background: #f8fafc; line-height: 1.5; }
+.pv-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem; padding-block: 0.75rem; padding-inline: clamp(1rem, 4vw, 2.5rem); background: #0f172a; color: #fff; }
+.pv-brand strong { font-size: 1.15rem; letter-spacing: 0.01em; }
+.pv-badge { display: inline-block; margin-inline-start: 0.5rem; padding-block: 0.1rem; padding-inline: 0.6rem; border-radius: 999px; background: #334155; font-size: 0.8rem; }
+.pv-sample { background: #f59e0b; color: #1f2937; font-weight: 600; }
+.pv-lang { display: inline-flex; border: 1px solid #475569; border-radius: 999px; overflow: hidden; }
+.pv-lang a { padding-block: 0.35rem; padding-inline: 0.9rem; color: #e2e8f0; text-decoration: none; font-size: 0.9rem; }
+.pv-lang a[aria-current="page"] { background: #fff; color: #0f172a; font-weight: 600; }
+.pv-lang a:focus-visible { outline: 3px solid #93c5fd; outline-offset: -3px; }
+.pv-main { max-inline-size: 1080px; margin-inline: auto; padding-block: 1.5rem 3rem; padding-inline: clamp(1rem, 4vw, 2rem); }
+.pv-main h1 { margin-block: 0.25rem 0.25rem; font-size: clamp(1.5rem, 3vw, 2.1rem); }
+.pv-cap { margin-block: 0 1rem; color: #475569; }
+.pv-foot { margin-block-start: 1.25rem; font-size: 0.9rem; color: #64748b; }
