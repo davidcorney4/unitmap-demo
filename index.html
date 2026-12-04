@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UnitMap — Show which units are available — on the plan itself.</title>
+  <meta name="description" content="Upload a site or floor plan, draw each unit, and embed the map on WordPress. Visitors click a unit for status, price, and specs, then send an enquiry. In Pro, sales updates a Google Sheet and the map follows.">
+  <link rel="icon" href="data:,">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { color-scheme: light; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.55;
+      color: #142033;
+      background: #f4f1ea;
+    }
+    a { color: #1a4e8a; }
+    a:hover { color: #0f335c; }
+    a:focus-visible { outline: 3px solid #1a4e8a; outline-offset: 2px; }
+    header, footer {
+      padding-block: 1rem;
+      padding-inline: clamp(1rem, 4vw, 2rem);
+    }
+    header {
+      border-bottom: 1px solid #d8d3cb;
+      background: #142033;
+      color: #fff;
+    }
+    .brand {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: #fff;
+    }
+    main {
+      max-width: 52rem;
+      margin-inline: auto;
+      padding: 2rem clamp(1rem, 4vw, 2rem) 3.5rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.75rem, 4.5vw, 2.4rem);
+      line-height: 1.2;
+      font-weight: 700;
+    }
+    h2 { margin: 0 0 0.5rem; font-size: 1.25rem; line-height: 1.3; }
+    h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
+    .lede { margin: 0 0 1.25rem; color: #2b3a4d; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin: 0 0 0.25rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.65rem 1rem;
+      min-height: 44px;
+      border: 1px solid #1a4e8a;
+      border-radius: 6px;
+      background: #fff;
+      color: #1a4e8a;
+      text-decoration: none;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+    .btn:hover { background: #e8eef6; color: #0f335c; }
+    .btn:focus-visible { outline: 3px solid #1a4e8a; outline-offset: 2px; }
+    .btn-primary { background: #1a4e8a; color: #fff; }
+    .btn-primary:hover { background: #0f335c; color: #fff; }
+    .btn-wait { border-color: #5c4a1e; color: #5c4a1e; background: #fff8e8; }
+    .btn-wait:hover { background: #f3e7c6; color: #3d3010; }
+    .note { margin: 1.75rem 0 0.75rem; color: #2b3a4d; }
+    .demos { display: grid; gap: 1rem; margin: 0 0 2.5rem; }
+    .card {
+      background: #fff;
+      border: 1px solid #d8d3cb;
+      border-radius: 10px;
+      padding: 1rem 1rem 1.15rem;
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.65rem; }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      background: #efe6c8;
+      color: #5c4a1e;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+    .badge-pro { background: #142033; color: #fff; }
+    .card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid #d8d3cb;
+      border-radius: 6px;
+      margin: 0 0 0.75rem;
+      background: #fff;
+    }
+    .card p { margin: 0 0 0.85rem; }
+    .card .actions { margin: 0; }
+    .benefits { display: grid; gap: 1.25rem; margin: 0 0 2.5rem; }
+    .benefit p, .faq-item p { margin: 0; color: #2b3a4d; }
+    .faq { margin: 0 0 2.5rem; }
+    .faq > h2 { margin-bottom: 1rem; }
+    .faq-item + .faq-item {
+      margin-top: 1rem;
+      padding-top: 1rem;
+      border-top: 1px solid #d8d3cb;
+    }
+    .bottom {
+      background: #142033;
+      color: #fff;
+      border-radius: 10px;
+      padding: 1.5rem 1.25rem 1.35rem;
+    }
+    .bottom h2, .bottom p { color: #fff; }
+    .bottom p { margin: 0 0 1rem; }
+    .bottom .btn { background: #fff; color: #142033; border-color: #fff; }
+    .bottom .btn:hover { background: #e8eef6; color: #0f335c; }
+    .bottom .btn-primary { background: #e8c15a; color: #142033; border-color: #e8c15a; }
+    .bottom .btn-primary:hover { background: #f3d37a; color: #142033; }
+    .bottom .btn-wait { background: #fff8e8; border-color: #fff8e8; color: #5c4a1e; }
+    footer {
+      border-top: 1px solid #d8d3cb;
+      font-size: 0.9rem;
+      color: #3d4a5c;
+    }
+    footer p { margin: 0; max-width: 52rem; margin-inline: auto; }
+    footer a { color: #3d4a5c; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <p class="brand">UnitMap</p>
+  </header>
+  <main>
+    <section aria-labelledby="hero-title">
+      <h1 id="hero-title">Show which units are available — on the plan itself.</h1>
+      <p class="lede">Upload a site or floor plan, draw each unit, and embed the map on WordPress. Visitors click a unit for status, price, and specs, then send an enquiry. In Pro, sales updates a Google Sheet and the map follows.</p>
+      <p class="actions">
+        <a class="btn btn-primary" href="https://playground.wordpress.net/?blueprint-url=https://davidcorney4.github.io/unitmap-demo/blueprint-en.json">Try Live Demo</a>
+        <a class="btn" href="https://playground.wordpress.net/?blueprint-url=https://davidcorney4.github.io/unitmap-demo/blueprint-he.json">RTL demo</a>
+        <a class="btn" href="https://davidcorney4.github.io/unitmap-demo/static-pro-preview/">Pro preview</a>
+        <a class="btn" href="https://davidcorney4.github.io/unitmap-demo/unitmap-free.zip">Download the Free zip</a>
+        <a class="btn btn-wait" href="mailto:davidcorney4@gmail.com?subject=UnitMap%20Pro%20waitlist">Join the Pro waitlist</a>
+      </p>
+    </section>
+
+    <p class="note">These are not live listings and not client projects.</p>
+    <section class="demos" aria-label="Sample data">
+      <article class="card">
+        <div class="badges"><span class="badge">Sample data</span></div>
+        <img src="sample-project-english.png" width="1440" height="900" alt="Sample project (English). Click a unit. This is sample data, not a live listing.">
+        <p>Sample project (English). Click a unit. This is sample data, not a live listing.</p>
+        <p class="actions">
+          <a class="btn btn-primary" href="https://playground.wordpress.net/?blueprint-url=https://davidcorney4.github.io/unitmap-demo/blueprint-en.json">Try Live Demo</a>
+        </p>
+      </article>
+      <article class="card">
+        <div class="badges"><span class="badge">Sample data</span></div>
+        <p>Sample project (Hebrew, RTL). Same plugin, native right-to-left layout. Sample data only.</p>
+        <p class="actions">
+          <a class="btn btn-primary" href="https://playground.wordpress.net/?blueprint-url=https://davidcorney4.github.io/unitmap-demo/blueprint-he.json">RTL demo</a>
+        </p>
+      </article>
+      <article class="card">
+        <div class="badges">
+          <span class="badge badge-pro">Pro preview</span>
+          <span class="badge">Sample data</span>
+        </div>
+        <p>Sample project (English). Click a unit. This is sample data, not a live listing.</p>
+        <p class="actions">
+          <a class="btn btn-primary" href="https://davidcorney4.github.io/unitmap-demo/static-pro-preview/">Pro preview</a>
+        </p>
+        <p>Sample project (Hebrew, RTL). Same plugin, native right-to-left layout. Sample data only.</p>
+        <p class="actions">
+          <a class="btn" href="https://davidcorney4.github.io/unitmap-demo/static-pro-preview/he.html">Hebrew / RTL</a>
+        </p>
+      </article>
+    </section>
+
+    <section class="benefits">
+      <article class="benefit">
+        <h2>Draw and embed in minutes</h2>
+        <p>Upload a PNG, JPG, or WebP plan, click to outline each unit, and paste a shortcode or drop in the Gutenberg block. No custom development and no front-end build step — UnitMap uses lightweight vanilla JavaScript.</p>
+      </article>
+      <article class="benefit">
+        <h2>Sales updates a Google Sheet, the map updates itself</h2>
+        <p>In Pro, paste a published Google Sheet CSV URL. When the team changes status or price in the sheet, the map syncs on a schedule (default 15 minutes), or immediately with Save &amp; sync now. No Google OAuth, no API keys. A manual CSV import and export is included for the same fields, and polygon shapes are left alone.</p>
+      </article>
+      <article class="benefit">
+        <h2>Multi-floor and building switcher</h2>
+        <p>In Pro, one embed can hold a site overview, buildings, and floors — each with its own image and units. Visitors switch levels inside the map, with no page reload. A filter bar narrows units by status, price, rooms, and floor.</p>
+      </article>
+      <article class="benefit">
+        <h2>Built for global and RTL sites</h2>
+        <p>English-first, with a right-to-left layout that works on Hebrew and Arabic sites. v1.0 includes Hebrew translations and a <code>.pot</code> file. Currency ($, €, £, ₪) and area (sqft or m²) are configurable per plan.</p>
+      </article>
+    </section>
+
+    <section class="faq">
+      <h2>Short buyer FAQ</h2>
+      <div class="faq-item">
+        <h3>What do I need to start?</h3>
+        <p>A WordPress site and a plan image (PNG, JPG, or WebP). Draw up to 10 units on one plan in the Free version, then embed the map.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can the sales team update availability without using WordPress?</h3>
+        <p>Yes, in Pro: edit a published Google Sheet, or import a CSV. Units match on unit code. Free users edit units in wp-admin.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Do I need a Google API key?</h3>
+        <p>No. Pro asks only for a published CSV URL.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Will this work on an Arabic or Hebrew site?</h3>
+        <p>Yes — the map and the admin editor support RTL layouts. Hebrew translations ship in v1.0. Arabic translations are not bundled; the RTL layout still applies.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Does it work with Elementor?</h3>
+        <p>Yes, via the <code>[unitmap_map id="123"]</code> shortcode. There is also a native Gutenberg block.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is SVG supported?</h3>
+        <p>Not in v1.0. Use PNG, JPG, or WebP. Unit outlines are drawn as a vector overlay on the image.</p>
+      </div>
+    </section>
+
+    <section class="bottom" aria-labelledby="bottom-title">
+      <h2 id="bottom-title">Put the plan on the site, and keep availability up to date.</h2>
+      <p>Try the sample map, or install the Free version and draw your first 10 units.</p>
+      <p class="actions">
+        <a class="btn btn-primary" href="https://playground.wordpress.net/?blueprint-url=https://davidcorney4.github.io/unitmap-demo/blueprint-en.json">Try Live Demo</a>
+        <a class="btn" href="https://playground.wordpress.net/?blueprint-url=https://davidcorney4.github.io/unitmap-demo/blueprint-he.json">RTL demo</a>
+        <a class="btn" href="https://davidcorney4.github.io/unitmap-demo/static-pro-preview/">Pro preview</a>
+        <a class="btn" href="https://davidcorney4.github.io/unitmap-demo/unitmap-free.zip">Download the Free zip</a>
+        <a class="btn btn-wait" href="mailto:davidcorney4@gmail.com?subject=UnitMap%20Pro%20waitlist">Join the Pro waitlist</a>
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p><a href="LICENSE">GPLv2 or later</a>
+      · <a href="https://github.com/davidcorney4/unitmap-demo">davidcorney4/unitmap-demo</a></p>
+  </footer>
+</body>
+</html>
