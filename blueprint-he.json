@@ -1,0 +1,65 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": {
+		"title": "UnitMap (Free) — sample project, Hebrew, RTL",
+		"description": "Interactive site plan with fictional sample data (Harbor Court). Not a live listing.",
+		"author": "UnitMap",
+		"categories": [
+			"Demo"
+		]
+	},
+	"landingPage": "/",
+	"preferredVersions": {
+		"php": "8.3",
+		"wp": "latest"
+	},
+	"login": true,
+	"steps": [
+		{
+			"step": "setSiteLanguage",
+			"language": "he_IL"
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "url",
+				"url": "https://davidcorney4.github.io/unitmap-demo/unitmap-free.zip"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "mkdir",
+			"path": "/wordpress/wp-content/unitmap-demo"
+		},
+		{
+			"step": "writeFile",
+			"path": "/wordpress/wp-content/unitmap-demo/import-sample.php",
+			"data": {
+				"resource": "url",
+				"url": "https://davidcorney4.github.io/unitmap-demo/tools/import-sample.php"
+			}
+		},
+		{
+			"step": "writeFile",
+			"path": "/wordpress/wp-content/unitmap-demo/sample-projects.json",
+			"data": {
+				"resource": "url",
+				"url": "https://davidcorney4.github.io/unitmap-demo/assets/sample-projects.json"
+			}
+		},
+		{
+			"step": "writeFile",
+			"path": "/wordpress/wp-content/unitmap-demo/he-floor1.png",
+			"data": {
+				"resource": "url",
+				"url": "https://davidcorney4.github.io/unitmap-demo/assets/he-floor1.png"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php require '/wordpress/wp-load.php'; require '/wordpress/wp-content/unitmap-demo/import-sample.php'; $r = unitmap_demo_import( '/wordpress/wp-content/unitmap-demo/sample-projects.json', 'he', 'free', '/wordpress/wp-content/unitmap-demo' ); if ( is_wp_error( $r ) ) { throw new Exception( $r->get_error_message() ); }"
+		}
+	]
+}
