@@ -1,0 +1,2138 @@
+{
+ "en": {
+  "title": "Harbor Court — Sample project",
+  "settings": {
+   "currency": "$",
+   "area_unit": "sqft"
+  },
+  "free": {
+   "levels": [
+    {
+     "id": "floor-1",
+     "name": "Floor 1",
+     "image": "en-floor1.png",
+     "image_width": 1600,
+     "image_height": 1000,
+     "units": [
+      {
+       "code": "A-101",
+       "label": "Apt 101",
+       "status": "available",
+       "price": 612000,
+       "area": 872,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "Corner unit, sea-facing balcony",
+       "points": [
+        [
+         5,
+         13
+        ],
+        [
+         27.5,
+         13
+        ],
+        [
+         27.5,
+         47
+        ],
+        [
+         5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-102",
+       "label": "Apt 102",
+       "status": "reserved",
+       "price": 621000,
+       "area": 872,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "Morning sun, quiet side",
+       "points": [
+        [
+         27.5,
+         13
+        ],
+        [
+         50,
+         13
+        ],
+        [
+         50,
+         47
+        ],
+        [
+         27.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-103",
+       "label": "Apt 103",
+       "status": "sold",
+       "price": 630000,
+       "area": 872,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "",
+       "points": [
+        [
+         50,
+         13
+        ],
+        [
+         72.5,
+         13
+        ],
+        [
+         72.5,
+         47
+        ],
+        [
+         50,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-104",
+       "label": "Apt 104",
+       "status": "available",
+       "price": 639000,
+       "area": 872,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "Corner unit, wraparound balcony",
+       "points": [
+        [
+         72.5,
+         13
+        ],
+        [
+         95,
+         13
+        ],
+        [
+         95,
+         47
+        ],
+        [
+         72.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-105",
+       "label": "Apt 105",
+       "status": "available",
+       "price": 455000,
+       "area": 797,
+       "rooms": "2",
+       "floor": "1",
+       "notes": "Garden view",
+       "points": [
+        [
+         5,
+         53
+        ],
+        [
+         25.62,
+         53
+        ],
+        [
+         25.62,
+         87
+        ],
+        [
+         5,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-106",
+       "label": "Apt 106",
+       "status": "sold",
+       "price": 464000,
+       "area": 797,
+       "rooms": "2",
+       "floor": "1",
+       "notes": "",
+       "points": [
+        [
+         25.62,
+         53
+        ],
+        [
+         46.25,
+         53
+        ],
+        [
+         46.25,
+         87
+        ],
+        [
+         25.62,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-107",
+       "label": "Apt 107",
+       "status": "reserved",
+       "price": 473000,
+       "area": 797,
+       "rooms": "2",
+       "floor": "1",
+       "notes": "Close to the lift",
+       "points": [
+        [
+         53.75,
+         53
+        ],
+        [
+         74.38,
+         53
+        ],
+        [
+         74.38,
+         87
+        ],
+        [
+         53.75,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-108",
+       "label": "Apt 108",
+       "status": "available",
+       "price": 482000,
+       "area": 797,
+       "rooms": "2",
+       "floor": "1",
+       "notes": "Corner unit",
+       "points": [
+        [
+         74.38,
+         53
+        ],
+        [
+         95,
+         53
+        ],
+        [
+         95,
+         87
+        ],
+        [
+         74.38,
+         87
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "pro": {
+   "levels": [
+    {
+     "id": "site",
+     "name": "Site overview",
+     "image": "en-site.png",
+     "image_width": 1600,
+     "image_height": 1000,
+     "units": [
+      {
+       "code": "T-1",
+       "label": "Townhouse 1",
+       "status": "sold",
+       "price": 925000,
+       "area": 1720,
+       "rooms": "4",
+       "floor": "G",
+       "notes": "Private garden and parking",
+       "points": [
+        [
+         6.88,
+         56
+        ],
+        [
+         21.25,
+         56
+        ],
+        [
+         21.25,
+         90
+        ],
+        [
+         6.88,
+         90
+        ]
+       ]
+      },
+      {
+       "code": "T-2",
+       "label": "Townhouse 2",
+       "status": "available",
+       "price": 950000,
+       "area": 1720,
+       "rooms": "4",
+       "floor": "G",
+       "notes": "Private garden and parking",
+       "points": [
+        [
+         21.88,
+         56
+        ],
+        [
+         36.25,
+         56
+        ],
+        [
+         36.25,
+         90
+        ],
+        [
+         21.88,
+         90
+        ]
+       ]
+      },
+      {
+       "code": "T-3",
+       "label": "Townhouse 3",
+       "status": "reserved",
+       "price": 975000,
+       "area": 1720,
+       "rooms": "4",
+       "floor": "G",
+       "notes": "Private garden and parking",
+       "points": [
+        [
+         36.88,
+         56
+        ],
+        [
+         51.25,
+         56
+        ],
+        [
+         51.25,
+         90
+        ],
+        [
+         36.88,
+         90
+        ]
+       ]
+      },
+      {
+       "code": "T-4",
+       "label": "Townhouse 4",
+       "status": "available",
+       "price": 1000000,
+       "area": 1720,
+       "rooms": "4",
+       "floor": "G",
+       "notes": "Private garden and parking",
+       "points": [
+        [
+         51.88,
+         56
+        ],
+        [
+         66.25,
+         56
+        ],
+        [
+         66.25,
+         90
+        ],
+        [
+         51.88,
+         90
+        ]
+       ]
+      },
+      {
+       "code": "T-5",
+       "label": "Townhouse 5",
+       "status": "sold",
+       "price": 1025000,
+       "area": 1720,
+       "rooms": "4",
+       "floor": "G",
+       "notes": "Private garden and parking",
+       "points": [
+        [
+         66.88,
+         56
+        ],
+        [
+         81.25,
+         56
+        ],
+        [
+         81.25,
+         90
+        ],
+        [
+         66.88,
+         90
+        ]
+       ]
+      },
+      {
+       "code": "T-6",
+       "label": "Townhouse 6",
+       "status": "available",
+       "price": 1050000,
+       "area": 1720,
+       "rooms": "4",
+       "floor": "G",
+       "notes": "Private garden and parking",
+       "points": [
+        [
+         81.88,
+         56
+        ],
+        [
+         96.25,
+         56
+        ],
+        [
+         96.25,
+         90
+        ],
+        [
+         81.88,
+         90
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "building-a",
+     "name": "Building A",
+     "image": "en-ground.png",
+     "image_width": 1600,
+     "image_height": 1000,
+     "units": [
+      {
+       "code": "R-1",
+       "label": "Shop 1",
+       "status": "available",
+       "price": 690000,
+       "area": 872,
+       "rooms": "",
+       "floor": "G",
+       "notes": "Street-facing shopfront",
+       "points": [
+        [
+         5,
+         13
+        ],
+        [
+         27.5,
+         13
+        ],
+        [
+         27.5,
+         47
+        ],
+        [
+         5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "R-2",
+       "label": "Shop 2",
+       "status": "sold",
+       "price": 720000,
+       "area": 872,
+       "rooms": "",
+       "floor": "G",
+       "notes": "Street-facing shopfront",
+       "points": [
+        [
+         27.5,
+         13
+        ],
+        [
+         50,
+         13
+        ],
+        [
+         50,
+         47
+        ],
+        [
+         27.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "R-3",
+       "label": "Shop 3",
+       "status": "available",
+       "price": 750000,
+       "area": 872,
+       "rooms": "",
+       "floor": "G",
+       "notes": "Street-facing shopfront",
+       "points": [
+        [
+         50,
+         13
+        ],
+        [
+         72.5,
+         13
+        ],
+        [
+         72.5,
+         47
+        ],
+        [
+         50,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "R-4",
+       "label": "Shop 4",
+       "status": "reserved",
+       "price": 780000,
+       "area": 872,
+       "rooms": "",
+       "floor": "G",
+       "notes": "Street-facing shopfront",
+       "points": [
+        [
+         72.5,
+         13
+        ],
+        [
+         95,
+         13
+        ],
+        [
+         95,
+         47
+        ],
+        [
+         72.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "R-5",
+       "label": "Shop 5",
+       "status": "available",
+       "price": 810000,
+       "area": 797,
+       "rooms": "",
+       "floor": "G",
+       "notes": "Street-facing shopfront",
+       "points": [
+        [
+         5,
+         53
+        ],
+        [
+         25.62,
+         53
+        ],
+        [
+         25.62,
+         87
+        ],
+        [
+         5,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "R-6",
+       "label": "Shop 6",
+       "status": "available",
+       "price": 840000,
+       "area": 797,
+       "rooms": "",
+       "floor": "G",
+       "notes": "Street-facing shopfront",
+       "points": [
+        [
+         74.38,
+         53
+        ],
+        [
+         95,
+         53
+        ],
+        [
+         95,
+         87
+        ],
+        [
+         74.38,
+         87
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "floor-1",
+     "name": "Floor 1",
+     "image": "en-floor1.png",
+     "image_width": 1600,
+     "image_height": 1000,
+     "units": [
+      {
+       "code": "A-101",
+       "label": "Apt 101",
+       "status": "available",
+       "price": 612000,
+       "area": 872,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "Corner unit, sea-facing balcony",
+       "points": [
+        [
+         5,
+         13
+        ],
+        [
+         27.5,
+         13
+        ],
+        [
+         27.5,
+         47
+        ],
+        [
+         5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-102",
+       "label": "Apt 102",
+       "status": "reserved",
+       "price": 621000,
+       "area": 872,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "Morning sun, quiet side",
+       "points": [
+        [
+         27.5,
+         13
+        ],
+        [
+         50,
+         13
+        ],
+        [
+         50,
+         47
+        ],
+        [
+         27.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-103",
+       "label": "Apt 103",
+       "status": "sold",
+       "price": 630000,
+       "area": 872,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "",
+       "points": [
+        [
+         50,
+         13
+        ],
+        [
+         72.5,
+         13
+        ],
+        [
+         72.5,
+         47
+        ],
+        [
+         50,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-104",
+       "label": "Apt 104",
+       "status": "available",
+       "price": 639000,
+       "area": 872,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "Corner unit, wraparound balcony",
+       "points": [
+        [
+         72.5,
+         13
+        ],
+        [
+         95,
+         13
+        ],
+        [
+         95,
+         47
+        ],
+        [
+         72.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-105",
+       "label": "Apt 105",
+       "status": "available",
+       "price": 455000,
+       "area": 797,
+       "rooms": "2",
+       "floor": "1",
+       "notes": "Garden view",
+       "points": [
+        [
+         5,
+         53
+        ],
+        [
+         25.62,
+         53
+        ],
+        [
+         25.62,
+         87
+        ],
+        [
+         5,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-106",
+       "label": "Apt 106",
+       "status": "sold",
+       "price": 464000,
+       "area": 797,
+       "rooms": "2",
+       "floor": "1",
+       "notes": "",
+       "points": [
+        [
+         25.62,
+         53
+        ],
+        [
+         46.25,
+         53
+        ],
+        [
+         46.25,
+         87
+        ],
+        [
+         25.62,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-107",
+       "label": "Apt 107",
+       "status": "reserved",
+       "price": 473000,
+       "area": 797,
+       "rooms": "2",
+       "floor": "1",
+       "notes": "Close to the lift",
+       "points": [
+        [
+         53.75,
+         53
+        ],
+        [
+         74.38,
+         53
+        ],
+        [
+         74.38,
+         87
+        ],
+        [
+         53.75,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-108",
+       "label": "Apt 108",
+       "status": "available",
+       "price": 482000,
+       "area": 797,
+       "rooms": "2",
+       "floor": "1",
+       "notes": "Corner unit",
+       "points": [
+        [
+         74.38,
+         53
+        ],
+        [
+         95,
+         53
+        ],
+        [
+         95,
+         87
+        ],
+        [
+         74.38,
+         87
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "floor-2",
+     "name": "Floor 2",
+     "image": "en-floor2.png",
+     "image_width": 1600,
+     "image_height": 1000,
+     "units": [
+      {
+       "code": "A-201",
+       "label": "Apt 201",
+       "status": "available",
+       "price": 633000,
+       "area": 872,
+       "rooms": "3",
+       "floor": "2",
+       "notes": "Corner unit, sea-facing balcony",
+       "points": [
+        [
+         5,
+         13
+        ],
+        [
+         27.5,
+         13
+        ],
+        [
+         27.5,
+         47
+        ],
+        [
+         5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-202",
+       "label": "Apt 202",
+       "status": "available",
+       "price": 642000,
+       "area": 872,
+       "rooms": "3",
+       "floor": "2",
+       "notes": "Morning sun, quiet side",
+       "points": [
+        [
+         27.5,
+         13
+        ],
+        [
+         50,
+         13
+        ],
+        [
+         50,
+         47
+        ],
+        [
+         27.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-203",
+       "label": "Apt 203",
+       "status": "reserved",
+       "price": 651000,
+       "area": 872,
+       "rooms": "3",
+       "floor": "2",
+       "notes": "",
+       "points": [
+        [
+         50,
+         13
+        ],
+        [
+         72.5,
+         13
+        ],
+        [
+         72.5,
+         47
+        ],
+        [
+         50,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-204",
+       "label": "Apt 204",
+       "status": "sold",
+       "price": 660000,
+       "area": 872,
+       "rooms": "3",
+       "floor": "2",
+       "notes": "Corner unit, wraparound balcony",
+       "points": [
+        [
+         72.5,
+         13
+        ],
+        [
+         95,
+         13
+        ],
+        [
+         95,
+         47
+        ],
+        [
+         72.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-205",
+       "label": "Apt 205",
+       "status": "available",
+       "price": 471000,
+       "area": 797,
+       "rooms": "2",
+       "floor": "2",
+       "notes": "Garden view",
+       "points": [
+        [
+         5,
+         53
+        ],
+        [
+         25.62,
+         53
+        ],
+        [
+         25.62,
+         87
+        ],
+        [
+         5,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-206",
+       "label": "Apt 206",
+       "status": "reserved",
+       "price": 480000,
+       "area": 797,
+       "rooms": "2",
+       "floor": "2",
+       "notes": "",
+       "points": [
+        [
+         25.62,
+         53
+        ],
+        [
+         46.25,
+         53
+        ],
+        [
+         46.25,
+         87
+        ],
+        [
+         25.62,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-207",
+       "label": "Apt 207",
+       "status": "available",
+       "price": 489000,
+       "area": 797,
+       "rooms": "2",
+       "floor": "2",
+       "notes": "Close to the lift",
+       "points": [
+        [
+         53.75,
+         53
+        ],
+        [
+         74.38,
+         53
+        ],
+        [
+         74.38,
+         87
+        ],
+        [
+         53.75,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-208",
+       "label": "Apt 208",
+       "status": "sold",
+       "price": 498000,
+       "area": 797,
+       "rooms": "2",
+       "floor": "2",
+       "notes": "Corner unit",
+       "points": [
+        [
+         74.38,
+         53
+        ],
+        [
+         95,
+         53
+        ],
+        [
+         95,
+         87
+        ],
+        [
+         74.38,
+         87
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "he": {
+  "title": "חצר הנמל — פרויקט לדוגמה",
+  "settings": {
+   "currency": "₪",
+   "area_unit": "m²"
+  },
+  "free": {
+   "levels": [
+    {
+     "id": "floor-1",
+     "name": "קומה 1",
+     "image": "he-floor1.png",
+     "image_width": 1600,
+     "image_height": 1000,
+     "units": [
+      {
+       "code": "A-101",
+       "label": "דירה 101",
+       "status": "available",
+       "price": 2890000,
+       "area": 81,
+       "rooms": "4",
+       "floor": "1",
+       "notes": "דירת פינה, מרפסת לכיוון הים",
+       "points": [
+        [
+         5,
+         13
+        ],
+        [
+         27.5,
+         13
+        ],
+        [
+         27.5,
+         47
+        ],
+        [
+         5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-102",
+       "label": "דירה 102",
+       "status": "reserved",
+       "price": 2940000,
+       "area": 81,
+       "rooms": "4",
+       "floor": "1",
+       "notes": "שמש בוקר, צד שקט",
+       "points": [
+        [
+         27.5,
+         13
+        ],
+        [
+         50,
+         13
+        ],
+        [
+         50,
+         47
+        ],
+        [
+         27.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-103",
+       "label": "דירה 103",
+       "status": "sold",
+       "price": 2980000,
+       "area": 81,
+       "rooms": "4",
+       "floor": "1",
+       "notes": "",
+       "points": [
+        [
+         50,
+         13
+        ],
+        [
+         72.5,
+         13
+        ],
+        [
+         72.5,
+         47
+        ],
+        [
+         50,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-104",
+       "label": "דירה 104",
+       "status": "available",
+       "price": 3030000,
+       "area": 81,
+       "rooms": "4",
+       "floor": "1",
+       "notes": "דירת פינה, מרפסת היקפית",
+       "points": [
+        [
+         72.5,
+         13
+        ],
+        [
+         95,
+         13
+        ],
+        [
+         95,
+         47
+        ],
+        [
+         72.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-105",
+       "label": "דירה 105",
+       "status": "available",
+       "price": 2350000,
+       "area": 74,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "נוף לגינה",
+       "points": [
+        [
+         5,
+         53
+        ],
+        [
+         25.62,
+         53
+        ],
+        [
+         25.62,
+         87
+        ],
+        [
+         5,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-106",
+       "label": "דירה 106",
+       "status": "sold",
+       "price": 2400000,
+       "area": 74,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "",
+       "points": [
+        [
+         25.62,
+         53
+        ],
+        [
+         46.25,
+         53
+        ],
+        [
+         46.25,
+         87
+        ],
+        [
+         25.62,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-107",
+       "label": "דירה 107",
+       "status": "reserved",
+       "price": 2440000,
+       "area": 74,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "קרוב למעלית",
+       "points": [
+        [
+         53.75,
+         53
+        ],
+        [
+         74.38,
+         53
+        ],
+        [
+         74.38,
+         87
+        ],
+        [
+         53.75,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-108",
+       "label": "דירה 108",
+       "status": "available",
+       "price": 2490000,
+       "area": 74,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "דירת פינה",
+       "points": [
+        [
+         74.38,
+         53
+        ],
+        [
+         95,
+         53
+        ],
+        [
+         95,
+         87
+        ],
+        [
+         74.38,
+         87
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "pro": {
+   "levels": [
+    {
+     "id": "site",
+     "name": "מבט על",
+     "image": "he-site.png",
+     "image_width": 1600,
+     "image_height": 1000,
+     "units": [
+      {
+       "code": "T-1",
+       "label": "קוטג׳ 1",
+       "status": "sold",
+       "price": 4650000,
+       "area": 160,
+       "rooms": "5",
+       "floor": "קרקע",
+       "notes": "גינה פרטית וחניה צמודה",
+       "points": [
+        [
+         6.88,
+         56
+        ],
+        [
+         21.25,
+         56
+        ],
+        [
+         21.25,
+         90
+        ],
+        [
+         6.88,
+         90
+        ]
+       ]
+      },
+      {
+       "code": "T-2",
+       "label": "קוטג׳ 2",
+       "status": "available",
+       "price": 4770000,
+       "area": 160,
+       "rooms": "5",
+       "floor": "קרקע",
+       "notes": "גינה פרטית וחניה צמודה",
+       "points": [
+        [
+         21.88,
+         56
+        ],
+        [
+         36.25,
+         56
+        ],
+        [
+         36.25,
+         90
+        ],
+        [
+         21.88,
+         90
+        ]
+       ]
+      },
+      {
+       "code": "T-3",
+       "label": "קוטג׳ 3",
+       "status": "reserved",
+       "price": 4890000,
+       "area": 160,
+       "rooms": "5",
+       "floor": "קרקע",
+       "notes": "גינה פרטית וחניה צמודה",
+       "points": [
+        [
+         36.88,
+         56
+        ],
+        [
+         51.25,
+         56
+        ],
+        [
+         51.25,
+         90
+        ],
+        [
+         36.88,
+         90
+        ]
+       ]
+      },
+      {
+       "code": "T-4",
+       "label": "קוטג׳ 4",
+       "status": "available",
+       "price": 5010000,
+       "area": 160,
+       "rooms": "5",
+       "floor": "קרקע",
+       "notes": "גינה פרטית וחניה צמודה",
+       "points": [
+        [
+         51.88,
+         56
+        ],
+        [
+         66.25,
+         56
+        ],
+        [
+         66.25,
+         90
+        ],
+        [
+         51.88,
+         90
+        ]
+       ]
+      },
+      {
+       "code": "T-5",
+       "label": "קוטג׳ 5",
+       "status": "sold",
+       "price": 5130000,
+       "area": 160,
+       "rooms": "5",
+       "floor": "קרקע",
+       "notes": "גינה פרטית וחניה צמודה",
+       "points": [
+        [
+         66.88,
+         56
+        ],
+        [
+         81.25,
+         56
+        ],
+        [
+         81.25,
+         90
+        ],
+        [
+         66.88,
+         90
+        ]
+       ]
+      },
+      {
+       "code": "T-6",
+       "label": "קוטג׳ 6",
+       "status": "available",
+       "price": 5250000,
+       "area": 160,
+       "rooms": "5",
+       "floor": "קרקע",
+       "notes": "גינה פרטית וחניה צמודה",
+       "points": [
+        [
+         81.88,
+         56
+        ],
+        [
+         96.25,
+         56
+        ],
+        [
+         96.25,
+         90
+        ],
+        [
+         81.88,
+         90
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "building-a",
+     "name": "בניין A",
+     "image": "he-ground.png",
+     "image_width": 1600,
+     "image_height": 1000,
+     "units": [
+      {
+       "code": "R-1",
+       "label": "חנות 1",
+       "status": "available",
+       "price": 3200000,
+       "area": 81,
+       "rooms": "",
+       "floor": "קרקע",
+       "notes": "חזית מסחרית לרחוב",
+       "points": [
+        [
+         5,
+         13
+        ],
+        [
+         27.5,
+         13
+        ],
+        [
+         27.5,
+         47
+        ],
+        [
+         5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "R-2",
+       "label": "חנות 2",
+       "status": "sold",
+       "price": 3350000,
+       "area": 81,
+       "rooms": "",
+       "floor": "קרקע",
+       "notes": "חזית מסחרית לרחוב",
+       "points": [
+        [
+         27.5,
+         13
+        ],
+        [
+         50,
+         13
+        ],
+        [
+         50,
+         47
+        ],
+        [
+         27.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "R-3",
+       "label": "חנות 3",
+       "status": "available",
+       "price": 3500000,
+       "area": 81,
+       "rooms": "",
+       "floor": "קרקע",
+       "notes": "חזית מסחרית לרחוב",
+       "points": [
+        [
+         50,
+         13
+        ],
+        [
+         72.5,
+         13
+        ],
+        [
+         72.5,
+         47
+        ],
+        [
+         50,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "R-4",
+       "label": "חנות 4",
+       "status": "reserved",
+       "price": 3650000,
+       "area": 81,
+       "rooms": "",
+       "floor": "קרקע",
+       "notes": "חזית מסחרית לרחוב",
+       "points": [
+        [
+         72.5,
+         13
+        ],
+        [
+         95,
+         13
+        ],
+        [
+         95,
+         47
+        ],
+        [
+         72.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "R-5",
+       "label": "חנות 5",
+       "status": "available",
+       "price": 3800000,
+       "area": 74,
+       "rooms": "",
+       "floor": "קרקע",
+       "notes": "חזית מסחרית לרחוב",
+       "points": [
+        [
+         5,
+         53
+        ],
+        [
+         25.62,
+         53
+        ],
+        [
+         25.62,
+         87
+        ],
+        [
+         5,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "R-6",
+       "label": "חנות 6",
+       "status": "available",
+       "price": 3950000,
+       "area": 74,
+       "rooms": "",
+       "floor": "קרקע",
+       "notes": "חזית מסחרית לרחוב",
+       "points": [
+        [
+         74.38,
+         53
+        ],
+        [
+         95,
+         53
+        ],
+        [
+         95,
+         87
+        ],
+        [
+         74.38,
+         87
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "floor-1",
+     "name": "קומה 1",
+     "image": "he-floor1.png",
+     "image_width": 1600,
+     "image_height": 1000,
+     "units": [
+      {
+       "code": "A-101",
+       "label": "דירה 101",
+       "status": "available",
+       "price": 2890000,
+       "area": 81,
+       "rooms": "4",
+       "floor": "1",
+       "notes": "דירת פינה, מרפסת לכיוון הים",
+       "points": [
+        [
+         5,
+         13
+        ],
+        [
+         27.5,
+         13
+        ],
+        [
+         27.5,
+         47
+        ],
+        [
+         5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-102",
+       "label": "דירה 102",
+       "status": "reserved",
+       "price": 2940000,
+       "area": 81,
+       "rooms": "4",
+       "floor": "1",
+       "notes": "שמש בוקר, צד שקט",
+       "points": [
+        [
+         27.5,
+         13
+        ],
+        [
+         50,
+         13
+        ],
+        [
+         50,
+         47
+        ],
+        [
+         27.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-103",
+       "label": "דירה 103",
+       "status": "sold",
+       "price": 2980000,
+       "area": 81,
+       "rooms": "4",
+       "floor": "1",
+       "notes": "",
+       "points": [
+        [
+         50,
+         13
+        ],
+        [
+         72.5,
+         13
+        ],
+        [
+         72.5,
+         47
+        ],
+        [
+         50,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-104",
+       "label": "דירה 104",
+       "status": "available",
+       "price": 3030000,
+       "area": 81,
+       "rooms": "4",
+       "floor": "1",
+       "notes": "דירת פינה, מרפסת היקפית",
+       "points": [
+        [
+         72.5,
+         13
+        ],
+        [
+         95,
+         13
+        ],
+        [
+         95,
+         47
+        ],
+        [
+         72.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-105",
+       "label": "דירה 105",
+       "status": "available",
+       "price": 2350000,
+       "area": 74,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "נוף לגינה",
+       "points": [
+        [
+         5,
+         53
+        ],
+        [
+         25.62,
+         53
+        ],
+        [
+         25.62,
+         87
+        ],
+        [
+         5,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-106",
+       "label": "דירה 106",
+       "status": "sold",
+       "price": 2400000,
+       "area": 74,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "",
+       "points": [
+        [
+         25.62,
+         53
+        ],
+        [
+         46.25,
+         53
+        ],
+        [
+         46.25,
+         87
+        ],
+        [
+         25.62,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-107",
+       "label": "דירה 107",
+       "status": "reserved",
+       "price": 2440000,
+       "area": 74,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "קרוב למעלית",
+       "points": [
+        [
+         53.75,
+         53
+        ],
+        [
+         74.38,
+         53
+        ],
+        [
+         74.38,
+         87
+        ],
+        [
+         53.75,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-108",
+       "label": "דירה 108",
+       "status": "available",
+       "price": 2490000,
+       "area": 74,
+       "rooms": "3",
+       "floor": "1",
+       "notes": "דירת פינה",
+       "points": [
+        [
+         74.38,
+         53
+        ],
+        [
+         95,
+         53
+        ],
+        [
+         95,
+         87
+        ],
+        [
+         74.38,
+         87
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "floor-2",
+     "name": "קומה 2",
+     "image": "he-floor2.png",
+     "image_width": 1600,
+     "image_height": 1000,
+     "units": [
+      {
+       "code": "A-201",
+       "label": "דירה 201",
+       "status": "available",
+       "price": 2990000,
+       "area": 81,
+       "rooms": "4",
+       "floor": "2",
+       "notes": "דירת פינה, מרפסת לכיוון הים",
+       "points": [
+        [
+         5,
+         13
+        ],
+        [
+         27.5,
+         13
+        ],
+        [
+         27.5,
+         47
+        ],
+        [
+         5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-202",
+       "label": "דירה 202",
+       "status": "available",
+       "price": 3040000,
+       "area": 81,
+       "rooms": "4",
+       "floor": "2",
+       "notes": "שמש בוקר, צד שקט",
+       "points": [
+        [
+         27.5,
+         13
+        ],
+        [
+         50,
+         13
+        ],
+        [
+         50,
+         47
+        ],
+        [
+         27.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-203",
+       "label": "דירה 203",
+       "status": "reserved",
+       "price": 3080000,
+       "area": 81,
+       "rooms": "4",
+       "floor": "2",
+       "notes": "",
+       "points": [
+        [
+         50,
+         13
+        ],
+        [
+         72.5,
+         13
+        ],
+        [
+         72.5,
+         47
+        ],
+        [
+         50,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-204",
+       "label": "דירה 204",
+       "status": "sold",
+       "price": 3130000,
+       "area": 81,
+       "rooms": "4",
+       "floor": "2",
+       "notes": "דירת פינה, מרפסת היקפית",
+       "points": [
+        [
+         72.5,
+         13
+        ],
+        [
+         95,
+         13
+        ],
+        [
+         95,
+         47
+        ],
+        [
+         72.5,
+         47
+        ]
+       ]
+      },
+      {
+       "code": "A-205",
+       "label": "דירה 205",
+       "status": "available",
+       "price": 2430000,
+       "area": 74,
+       "rooms": "3",
+       "floor": "2",
+       "notes": "נוף לגינה",
+       "points": [
+        [
+         5,
+         53
+        ],
+        [
+         25.62,
+         53
+        ],
+        [
+         25.62,
+         87
+        ],
+        [
+         5,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-206",
+       "label": "דירה 206",
+       "status": "reserved",
+       "price": 2480000,
+       "area": 74,
+       "rooms": "3",
+       "floor": "2",
+       "notes": "",
+       "points": [
+        [
+         25.62,
+         53
+        ],
+        [
+         46.25,
+         53
+        ],
+        [
+         46.25,
+         87
+        ],
+        [
+         25.62,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-207",
+       "label": "דירה 207",
+       "status": "available",
+       "price": 2520000,
+       "area": 74,
+       "rooms": "3",
+       "floor": "2",
+       "notes": "קרוב למעלית",
+       "points": [
+        [
+         53.75,
+         53
+        ],
+        [
+         74.38,
+         53
+        ],
+        [
+         74.38,
+         87
+        ],
+        [
+         53.75,
+         87
+        ]
+       ]
+      },
+      {
+       "code": "A-208",
+       "label": "דירה 208",
+       "status": "sold",
+       "price": 2570000,
+       "area": 74,
+       "rooms": "3",
+       "floor": "2",
+       "notes": "דירת פינה",
+       "points": [
+        [
+         74.38,
+         53
+        ],
+        [
+         95,
+         53
+        ],
+        [
+         95,
+         87
+        ],
+        [
+         74.38,
+         87
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
